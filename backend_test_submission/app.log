@@ -1,0 +1,5 @@
+2025-09-20 12:42:57 | INFO | Request: GET http://127.0.0.1:8000/evaluation-service/register
+2025-09-20 12:42:57 | INFO | Response status: 405
+2025-09-20 12:43:06 | INFO | Request: POST http://127.0.0.1:8000/evaluation-service/register
+2025-09-20 12:43:06 | INFO | User registered: 1
+2025-09-20 12:43:06 | INFO | Response status: 200
